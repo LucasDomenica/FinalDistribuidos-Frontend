@@ -1,0 +1,63 @@
+.tableContainer {
+  width: min(1280px, 94vw);
+  padding: 1rem 0;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+}
+
+.table thead {
+  background: var(--surface2);
+}
+
+.table th,
+.table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.tableContainer button {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  font-weight: 600;
+}
+
+.createButton {
+  background-color: rgba(232, 168, 74, 0.14);
+  border-color: var(--accent2);
+  color: var(--accent);
+}
+
+.editButton {
+  background-color: rgba(91, 155, 213, 0.14);
+  border-color: var(--info);
+  color: #b9d9f6;
+}
+
+.deleteButton {
+  background-color: rgba(224, 82, 82, 0.14);
+  border-color: var(--danger);
+  color: #ffd1d1;
+}
+
+.createContainer {
+  margin-bottom: 1rem;
+}

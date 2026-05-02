@@ -1,0 +1,35 @@
+.adminContainer {
+  min-height: calc(100dvh - 108px);
+  padding: 1.5rem 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.adminHeader {
+  width: min(1280px, 94vw);
+  background: linear-gradient(160deg, var(--surface2), var(--surface));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.adminTitle {
+  color: var(--accent);
+  font-size: clamp(1.3rem, 1rem + 1vw, 1.8rem);
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.content {
+  width: min(1280px, 94vw);
+}

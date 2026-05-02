@@ -1,0 +1,65 @@
+.containerPostLogin {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: calc(100dvh - 108px);
+  gap: 2rem;
+  padding: 1.5rem;
+}
+
+.containerPostLogin h2 {
+  color: var(--accent);
+  text-align: center;
+  font-size: clamp(1.4rem, 1rem + 1vw, 2rem);
+}
+
+.containerFormPostLogin {
+  background: linear-gradient(160deg, var(--surface2), var(--surface));
+  border: 1px solid var(--border);
+  width: min(450px, 94vw);
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.35);
+}
+.containerInputs {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 0.4rem;
+}
+.containerInputs input {
+  padding: 0.6rem 0.75rem;
+  width: 100%;
+  border: 1px solid var(--border);
+  outline: none;
+  border-radius: 8px;
+  background: var(--surface3);
+  color: var(--text);
+}
+
+.containerInputs input:focus {
+  border-color: var(--accent2);
+}
+.containerButtons {
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+}
+
+.containerFormPostLogin button {
+  border: 1px solid var(--accent2);
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  background: var(--accent);
+  color: #231b0f;
+  font-weight: 700;
+  cursor: pointer;
+}

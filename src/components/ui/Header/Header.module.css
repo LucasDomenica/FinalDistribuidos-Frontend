@@ -1,0 +1,36 @@
+.containerHeader {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  min-height: 64px;
+  background: rgba(15, 14, 13, 0.9);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.containerContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: min(1280px, 94vw);
+}
+
+.containerContent h4 {
+  font-family: "DM Serif Display", serif;
+  color: var(--accent);
+  font-size: 1.35rem;
+  font-weight: 400;
+}
+.containerLoginAndLogout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.containerLoginAndLogout p {
+  color: var(--muted);
+}

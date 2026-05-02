@@ -1,0 +1,42 @@
+:root {
+  --bg: #0f0e0d;
+  --surface: #1a1814;
+  --surface2: #252219;
+  --surface3: #2e2a24;
+  --accent: #e8a84a;
+  --accent2: #c47c2a;
+  --text: #f5f0e8;
+  --muted: #8a8070;
+  --border: #3a3428;
+  --success: #4caf7d;
+  --danger: #e05252;
+  --info: #5b9bd5;
+  --warn: #e8a84a;
+  --radius: 10px;
+  --radius-lg: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(circle at top, #1a1610 0%, var(--bg) 50%);
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "DM Serif Display", serif;
+  letter-spacing: 0.02em;
+}
